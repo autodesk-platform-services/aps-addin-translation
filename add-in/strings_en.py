@@ -1,0 +1,20 @@
+COMMAND_NAME = 'Import/Export Parameters (CSV)'
+COMMAND_DESCRIPTION = 'Import or export parameters using a Comma Separated Values file\n'
+
+RADIO_IMPORT_EXPORT = ' Import / Export '
+RADIO_IMPORT = 'Import'
+RADIO_EXPORT = 'Export'
+
+FILE_DIALOG_TITLE = 'Provide the parameters file'
+FILE_DIALOG_FILTER = 'Text files (*.csv)'
+
+MSG_OBJECT_MISSING = '{} is not specified'
+MSG_OBJECT_INVALID = '{} is not a valid object'
+MSG_COMMAND_EXECUTE_FAILED = 'command executed failed:\n{}'
+MSG_PANEL_COMMAND_CREATED_FAILED = 'Panel command created failed:\n{}'
+MSG_ADDIN_START_FAILED = 'Add-In Start Failed:\n{}'
+MSG_ADDIN_STOP_FAILED = 'Add-In Stop Failed:\n{}'
+MSG_FAILED = 'Failed:\n{}'
+MSG_PARAMETERS_WRITTEN = 'Parameters have been saved to {}'
+MSG_COULD_NOT_SET_PARAMETERS = 'Could not set the following parameters:'
+MSG_FINISHED_READING_UPDATING = 'Finished reading and updating parameters'

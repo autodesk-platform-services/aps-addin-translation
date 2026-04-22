@@ -1,0 +1,18 @@
+{
+  "name": "aps-translation-web",
+  "version": "1.0.0",
+  "description": "A sample app for using the Machine Translation API in Autodesk Platform Services to translate strings in a Fusion 360 add-in.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2"
+  }
+}

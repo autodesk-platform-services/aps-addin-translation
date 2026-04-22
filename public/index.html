@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>APS Translation Demo</title>
+    <style>
+        :root {
+            --bg: #f5f7fb;
+            --card: #ffffff;
+            --text: #1f2937;
+            --muted: #6b7280;
+            --accent: #0b6df0;
+            --border: #dbe2ef;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            background: radial-gradient(circle at top right, #dce8ff, var(--bg) 55%);
+            color: var(--text);
+            display: grid;
+            place-items: center;
+            padding: 24px;
+        }
+
+        .card {
+            width: min(680px, 100%);
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 12px 30px rgba(17, 24, 39, 0.08);
+        }
+
+        h1 {
+            margin: 0 0 8px;
+            font-size: 1.8rem;
+        }
+
+        p {
+            margin: 0 0 16px;
+            color: var(--muted);
+        }
+
+        .row {
+            margin: 12px 0;
+            padding: 12px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: #f9fbff;
+        }
+
+        .label {
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+
+        .value {
+            margin-top: 6px;
+            font-weight: 600;
+        }
+
+        .field {
+            margin: 12px 0;
+        }
+
+        .field select {
+            margin-top: 6px;
+            width: 100%;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 10px 12px;
+            background: #fff;
+            color: var(--text);
+        }
+
+        button {
+            margin-top: 12px;
+            border: 0;
+            background: var(--accent);
+            color: #fff;
+            padding: 10px 14px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            filter: brightness(1.05);
+        }
+    </style>
+</head>
+
+<body>
+    <main class="card">
+        <h1>My Fusion Add-In</h1>
+
+        <section class="field">
+            <label class="label" for="languageSelect">Selected language</label>
+            <select id="languageSelect" name="selectedLanguage">
+                <option value="en">English</option>
+                <option value="de">German</option>
+                <option value="fr">French</option>
+                <option value="es">Spanish</option>
+                <option value="ja">Japanese</option>
+            </select>
+        </section>
+
+        <button id="downloadBtn" type="button">Download</button>
+    </main>
+
+    <script src="/app.js"></script>
+</body>
+
+</html>
