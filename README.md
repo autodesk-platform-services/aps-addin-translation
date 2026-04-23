@@ -16,6 +16,10 @@ This makes the translation of the add-in to other languages much easier, since o
 
 When the user selects a language, the app generates a new `strings-{language code}.py` file and uses it inside the zip file that was created from the `ParameterIO.bundle` folder that contains all the other files of the add-in.
 
+The UI of the sample lists all the supported languages provided by the https://developer.api.autodesk.com/languagetranslation/v1/languages endpoint.
+
+Then the `strings.py` file's content is translated using the https://developer.api.autodesk.com/languagetranslation/v1/translate endpoint.
+
 ---
 
 ## Run locally
