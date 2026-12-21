@@ -140,10 +140,10 @@ async function generateZip(languageCode) {
     const stringFileName = `strings_${languageCode}.py`;
     const stringsFilePath = await createStringsFile(strings, stringFileName);
 
-    const archiver = require("archiver");
+    const { ZipArchive } = await import("archiver");
     const inputDir = path.resolve(__dirname, "add-in", "ParameterIO.bundle");
     const output = require("fs").createWriteStream(filePath);
-    const archive = archiver("zip", {});
+    const archive = new ZipArchive({});
 
     await new Promise((resolve, reject) => {
         output.on("close", resolve);
